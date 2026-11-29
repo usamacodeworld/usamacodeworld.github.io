@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ur-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Hijab 🤍</title>
+<meta name="description" content="Hijab, ek scan karna hai… tap karo 🤍">
+<meta property="og:title" content="For Hijab 🤍">
+<meta property="og:description" content="Hijab, ek scan karna hai… tap karo 🤍">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E1220">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;700&family=Caveat:wght@600&display=swap">
+<style>
+  :root{
+    --night:#0E1220; --plum:#1C1528; --cream:#F6EFE6; --soft:#C9C2D6;
+    --rose:#EE8FA0; --laser:#FF4D6D; --ink:#2A0F18; --mint:#9FE3C1;
+    --serif:'Cormorant Garamond',Georgia,serif;
+    --sans:'Nunito Sans',Arial,sans-serif;
+    --mono:'JetBrains Mono','Courier New',monospace;
+    --hand:'Caveat','Brush Script MT',cursive;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:var(--night);color:var(--cream);font-family:var(--sans);overflow:hidden;-webkit-tap-highlight-color:transparent}
+  body{touch-action:pan-y}
+
+  /* stars */
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+  .stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.0;animation:tw 4s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.05}50%{opacity:.6}}
+
+  .deck{position:fixed;inset:0;z-index:1}
+  .slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;
+    padding:clamp(28px,7vw,120px);gap:clamp(18px,3vh,40px);
+    opacity:0;visibility:hidden;transform:translateY(24px);
+    transition:opacity .7s ease,transform .7s ease,visibility 0s linear .7s}
+  .slide.on{opacity:1;visibility:visible;transform:none;transition:opacity .7s ease,transform .7s ease,visibility 0s}
+  .slide.plum{background:var(--plum)}
+  .slide.rose{background:var(--rose);color:var(--ink)}
+
+  .eyebrow{font-family:var(--mono);font-size:clamp(12px,1.6vw,20px);letter-spacing:.35em;color:var(--rose)}
+  .rose .eyebrow{color:var(--ink)}
+  .display{font-family:var(--serif);font-weight:600;font-size:clamp(52px,10vw,140px);line-height:1.02}
+  .big{font-family:var(--serif);font-weight:500;font-size:clamp(32px,5.4vw,78px);line-height:1.15}
+  .big i,.display i{color:var(--rose)}
+  .lead{font-size:clamp(20px,3vw,42px);line-height:1.4}
+  .body{font-size:clamp(17px,2.2vw,30px);line-height:1.6;color:var(--soft);max-width:1100px}
+  .rose .body{color:var(--ink)}
+  .sign{font-family:var(--hand);font-size:clamp(40px,6vw,80px)}
+  .rule{width:120px;height:3px;background:var(--rose)}
+  .rose .rule{background:var(--ink)}
+
+  .slide.on .up{animation:up .9s ease-out both}
+  .slide.on .d1{animation-delay:.15s}.slide.on .d2{animation-delay:.8s}
+  .slide.on .d3{animation-delay:1.5s}.slide.on .d4{animation-delay:2.2s}.slide.on .d5{animation-delay:2.9s}
+  @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+  /* ---------- scanner ---------- */
+  .scanner{flex-direction:row;align-items:center;gap:clamp(24px,5vw,90px)}
+  .scanbox{position:relative;flex:0 0 auto;width:min(46vw,620px);aspect-ratio:1.35;background:var(--cream);
+    border-radius:24px;padding:7%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4%;
+    box-shadow:0 0 70px rgba(238,143,160,.35)}
+  .scanbox svg{width:100%;height:68%}
+  .code{font-family:var(--mono);font-size:clamp(13px,1.9vw,28px);letter-spacing:.3em;color:var(--night);font-weight:700}
+  .laser{position:absolute;left:4%;right:4%;top:10%;height:5px;border-radius:3px;background:var(--laser);
+    box-shadow:0 0 22px 6px rgba(255,77,109,.8);opacity:0}
+  .laser.go{opacity:1;animation:sweep .9s ease-in-out 2 alternate}
+  @keyframes sweep{from{top:10%}to{top:76%}}
+  .flash{position:absolute;inset:0;border-radius:24px;background:rgba(159,227,193,.0);pointer-events:none}
+  .flash.hit{animation:hit .45s ease-out}
+  @keyframes hit{0%{background:rgba(159,227,193,.55)}100%{background:rgba(159,227,193,0)}}
+  .corner{position:absolute;width:34px;height:34px;border:4px solid var(--laser)}
+  .c1{top:-10px;left:-10px;border-right:none;border-bottom:none;border-radius:10px 0 0 0}
+  .c2{top:-10px;right:-10px;border-left:none;border-bottom:none;border-radius:0 10px 0 0}
+  .c3{bottom:-10px;left:-10px;border-right:none;border-top:none;border-radius:0 0 0 10px}
+  .c4{bottom:-10px;right:-10px;border-left:none;border-top:none;border-radius:0 0 10px 0}
+
+  .log{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
+  .status{font-family:var(--mono);font-size:clamp(13px,1.6vw,20px);color:var(--soft);letter-spacing:.12em;min-height:1.6em}
+  .status b{color:var(--laser)}
+  .toprow{background:var(--rose);color:var(--ink);border-radius:16px;padding:clamp(12px,1.6vw,22px) clamp(14px,2vw,28px);
+    display:flex;justify-content:space-between;align-items:center;gap:12px;margin:6px 0 10px;
+    opacity:0;transform:scale(.92);transition:all .5s cubic-bezier(.2,1.4,.4,1)}
+  .toprow.show{opacity:1;transform:none}
+  .toprow .name{font-family:var(--mono);font-weight:700;font-size:clamp(17px,2.6vw,38px)}
+  .toprow .rank{font-family:var(--mono);font-weight:700;font-size:clamp(12px,1.6vw,22px);text-align:right}
+  .toprow .count{display:block;font-weight:400;opacity:.8}
+  .rows{display:flex;flex-direction:column;gap:6px}
+  .row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(201,194,214,.18);padding:6px 2px;
+    font-family:var(--mono);font-size:clamp(13px,1.8vw,26px);color:var(--soft);animation:rowin .4s ease-out both}
+  .row .val{color:var(--rose);font-weight:700;white-space:nowrap}
+  .row.u .val{color:var(--mint)}
+  @keyframes rowin{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+  .done{font-family:var(--mono);font-size:clamp(12px,1.5vw,20px);letter-spacing:.2em;color:var(--mint);opacity:0;transition:opacity .6s;margin-top:10px}
+  .done.show{opacity:1}
+
+  /* intro overlay */
+  .intro{position:fixed;inset:0;z-index:20;background:var(--night);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center;padding:32px;transition:opacity .8s}
+  .intro.hide{opacity:0;pointer-events:none}
+  .intro p.big{max-width:900px}
+  .btn{font-family:var(--mono);font-weight:700;letter-spacing:.2em;font-size:clamp(14px,1.8vw,20px);color:var(--ink);background:var(--rose);
+    border:none;border-radius:999px;padding:18px 34px;cursor:pointer;box-shadow:0 0 0 0 rgba(238,143,160,.6);animation:pulse 2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(238,143,160,.55)}70%{box-shadow:0 0 0 22px rgba(238,143,160,0)}100%{box-shadow:0 0 0 0 rgba(238,143,160,0)}}
+
+  /* nav */
+  .nav{position:fixed;left:0;right:0;bottom:max(18px,env(safe-area-inset-bottom));z-index:5;display:flex;justify-content:center;align-items:center;gap:18px;pointer-events:none}
+  .dots{display:flex;gap:8px}
+  .dots span{width:8px;height:8px;border-radius:50%;background:rgba(246,239,230,.25);transition:all .3s}
+  .dots span.on{background:var(--rose);width:24px;border-radius:6px}
+  .hint{position:fixed;right:22px;bottom:max(16px,env(safe-area-inset-bottom));z-index:5;font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:rgba(246,239,230,.45)}
+  body.onrose .dots span{background:rgba(42,15,24,.25)}body.onrose .dots span.on{background:var(--ink)}body.onrose .hint{color:rgba(42,15,24,.5)}
+  .again{pointer-events:auto;background:none;border:1px solid rgba(238,143,160,.5);color:var(--rose);font-family:var(--mono);font-size:12px;letter-spacing:.15em;padding:8px 14px;border-radius:999px;cursor:pointer;display:none}
+  .again.show{display:inline-block}
+
+  @media (max-width:760px){
+    .scanner{flex-direction:column;justify-content:flex-start;padding-top:max(36px,env(safe-area-inset-top))}
+    .scanbox{width:86vw;max-width:420px}
+    .log{width:100%}
+    .hint{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .slide,.slide.on{transition:none}
+    .slide.on .up{animation:none}
+  }
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+
+<div class="intro" id="intro">
+  <p class="eyebrow">DIL KA SCANNER</p>
+  <p class="big">Hijab, ek scan karna hai…<br><i>dil ka.</i></p>
+  <button class="btn" id="start">TAP KARO 🤍</button>
+</div>
+
+<main class="deck" id="deck">
+
+  <!-- 1 · scanner -->
+  <section class="slide scanner on">
+    <div class="scanbox" id="scanbox">
+      <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+      <svg id="barcode" viewBox="0 0 600 300" preserveAspectRatio="none" aria-label="Barcode"></svg>
+      <p class="code">HIJAB + USAMA</p>
+      <div class="laser" id="laser"></div>
+      <div class="flash" id="flash"></div>
+    </div>
+    <div class="log">
+      <p class="eyebrow">DIL KA SCANNER · RESULTS</p>
+      <p class="status" id="status">READY…</p>
+      <div class="toprow" id="toprow">
+        <span class="name">HIJAB KA PYAAR</span>
+        <span class="rank">ALWAYS · #1<span class="count" id="count">scanned 0x</span></span>
+      </div>
+      <div class="rows" id="rows"></div>
+      <p class="done" id="done">SCAN COMPLETE · ALWAYS ON TOP 🤍</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <p class="eyebrow up d1">HIJAB,</p>
+    <h1 class="display up d2">I love you.<br><i>Always.</i></h1>
+    <div class="rule up d3"></div>
+    <p class="body up d4">Ye sirf alfaaz nahi hain. Ye mere dil ka sach hai, aur hamesha rahega.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide plum">
+    <p class="eyebrow up d1">EK BAAT</p>
+    <p class="big up d2">Ab ho sakta hai aapko mere “I love you” pe, mere pyaar pe trust na ho…</p>
+    <p class="display up d3"><i>Lekin Hijab, trust me.</i><br>Bilkul.</p>
+    <p class="body up d4">Usama ki baat pakki hai. Pehle bhi thi, aaj bhi hai, hamesha rahegi.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <p class="eyebrow up d1">SACH BATAUN?</p>
+    <p class="big up d2">Maine poori koshish ki thi, Hijab. <i>Sach mein.</i></p>
+    <p class="lead up d3">Sab ke saamne muskura raha hoon,<br>par andar se toot chuka hoon.</p>
+    <p class="body up d4">Meri aankhein itni jalan kar rahi hain. Aansu hain, par ghar mein nikal nahi rahe.</p>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide plum">
+    <p class="eyebrow up d1">MERA BHAROSA</p>
+    <p class="display up d2">Mera bharosa<br><i>Allah</i> pe hai.</p>
+    <p class="lead up d3">Aur main hamesha tumhein Rab se maangunga.</p>
+    <p class="body up d4">Har dua mein, har sajde mein, tumhara naam hoga.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide rose">
+    <p class="eyebrow up d1">HIJAB, YAAD RAKHNA</p>
+    <p class="display up d2">Tum akeli nahi ho.</p>
+    <p class="body up d3">Jab bhi dil bhaari ho, jab bhi lage sab khatam ho gaya, bas itna yaad rakhna: koi hai jo tumhein har dua mein maangta hai.</p>
+    <div class="rule up d4"></div>
+    <p class="sign up d5">Hamesha tumhara, Usama 🤍</p>
+  </section>
+
+</main>
+
+<div class="nav"><div class="dots" id="dots"></div><button class="again" id="again">↻ SCAN AGAIN</button></div>
+<div class="hint">TAP / SWIPE →</div>
+
+<script>
+(function(){
+  // stars
+  var st=document.getElementById('stars');
+  for(var i=0;i<70;i++){var s=document.createElement('i');s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*4)+'s';st.appendChild(s);}
+
+  // barcode
+  var svg=document.getElementById('barcode'),x=0,seed=19;
+  function rnd(){seed=(seed*9301+49297)%233280;return seed/233280;}
+  var W=[3,4,6,8,10,12],G=[4,6,8],ns='http://www.w3.org/2000/svg';
+  while(true){var w=W[Math.floor(rnd()*W.length)];if(x+w>600)break;var r=document.createElementNS(ns,'rect');
+    r.setAttribute('x',x);r.setAttribute('y',0);r.setAttribute('width',w);r.setAttribute('height',300);r.setAttribute('fill','#0E1220');svg.appendChild(r);x+=w+G[Math.floor(rnd()*G.length)];}
+
+  // slides
+  var slides=[].slice.call(document.querySelectorAll('.slide')),cur=0,dots=document.getElementById('dots');
+  slides.forEach(function(_,i){var d=document.createElement('span');dots.appendChild(d);});
+  function show(n){if(n<0||n>=slides.length)return;slides[cur].classList.remove('on');cur=n;slides[cur].classList.add('on');
+    [].forEach.call(dots.children,function(d,i){d.classList.toggle('on',i===cur)});
+    document.getElementById('again').classList.toggle('show',cur===0&&scanned);
+    document.body.classList.toggle('onrose',slides[cur].classList.contains('rose'));}
+  show(0);
+
+  var started=false;
+  document.addEventListener('keydown',function(e){if(!started)return;if(e.key==='ArrowRight'||e.key===' ')show(cur+1);if(e.key==='ArrowLeft')show(cur-1);});
+  var sx=null;
+  document.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  document.addEventListener('touchend',function(e){if(!started||sx===null)return;var dx=e.changedTouches[0].clientX-sx;
+    if(Math.abs(dx)>50){show(dx<0?cur+1:cur-1);sx=null;return;}sx=null;},{passive:true});
+  document.getElementById('deck').addEventListener('click',function(e){if(!started)return;
+    if(e.clientX<window.innerWidth*0.3)show(cur-1);else show(cur+1);});
+
+  // beep
+  var ac=null;
+  function beep(f,d){try{if(!ac)return;var o=ac.createOscillator(),g=ac.createGain();o.type='square';o.frequency.value=f;
+    g.gain.setValueAtTime(.06,ac.currentTime);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+d);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+d);}catch(e){}}
+
+  // scan sequence: Hijab ka pyaar zyada dafa
+  var seq=[['u','Usama ki baat','PAKKI'],['h','Hijab ka pyaar','ALWAYS'],['h','Hijab ka pyaar','ALWAYS'],
+           ['u','Usama ki baat','PAKKI'],['h','Hijab ka pyaar','ALWAYS'],['h','Hijab ka pyaar','ALWAYS'],
+           ['h','Hijab ka pyaar','ALWAYS'],['h','Hijab ka pyaar','ALWAYS']];
+  var laser=document.getElementById('laser'),flash=document.getElementById('flash'),rows=document.getElementById('rows'),
+      status=document.getElementById('status'),toprow=document.getElementById('toprow'),count=document.getElementById('count'),
+      done=document.getElementById('done'),scanned=false,running=false;
+  var maxRows=window.innerWidth<760?5:6;
+
+  function runScan(){
+    if(running)return;running=true;rows.innerHTML='';toprow.classList.remove('show');done.classList.remove('show');
+    document.getElementById('again').classList.remove('show');
+    var hc=0,i=0;
+    function step(){
+      if(i>=seq.length){status.innerHTML='RESULT: <b>HIJAB KA PYAAR #1</b>';done.classList.add('show');
+        running=false;scanned=true;document.getElementById('again').classList.toggle('show',cur===0);beep(1320,.25);return;}
+      var it=seq[i],n=i+1;
+      status.innerHTML='SCANNING <b>#'+(n<10?'0'+n:n)+'</b> …';
+      laser.classList.remove('go');void laser.offsetWidth;laser.classList.add('go');
+      setTimeout(function(){
+        flash.classList.remove('hit');void flash.offsetWidth;flash.classList.add('hit');beep(it[0]==='h'?988:784,.12);
+        if(it[0]==='h'){hc++;count.textContent='scanned '+hc+'x';toprow.classList.add('show');}
+        var row=document.createElement('div');row.className='row '+it[0];
+        row.innerHTML='<span>SCAN '+(n<10?'0'+n:n)+' · '+it[1]+'</span><span class="val">'+it[2]+'</span>';
+        rows.insertBefore(row,rows.firstChild);
+        while(rows.children.length>maxRows)rows.removeChild(rows.lastChild);
+        status.innerHTML='SCANNED ✓ <b>'+it[1].toUpperCase()+'</b> → '+it[2];
+        i++;setTimeout(step,650);
+      },1800);
+    }
+    step();
+  }
+
+  document.getElementById('start').addEventListener('click',function(e){
+    e.stopPropagation();
+    try{ac=new (window.AudioContext||window.webkitAudioContext)();}catch(err){}
+    document.getElementById('intro').classList.add('hide');started=true;setTimeout(runScan,500);
+  });
+  document.getElementById('again').addEventListener('click',function(e){e.stopPropagation();runScan();});
+})();
+</script>
+</body>
+</html>
