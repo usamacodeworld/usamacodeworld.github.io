@@ -104,6 +104,12 @@
   .chip.bump{animation:bump .4s ease}
   @keyframes bump{50%{transform:scale(1.06)}}
   .chip.h{background:var(--rose);color:var(--ink);order:1}
+  .strike{position:relative;display:inline-block}
+  .strike::after{content:'';position:absolute;left:-4px;right:-4px;top:50%;height:3px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .5s ease}
+  .strike.done::after{transform:scaleX(1)}
+  .strike{font-size:1.15em}.strike.done{opacity:.85}
+  .unl{animation:pop .5s cubic-bezier(.2,1.6,.4,1)}
+  @keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
   .chip.u{background:rgba(159,227,193,.14);color:var(--mint);border:1px solid rgba(159,227,193,.4);order:2}
   .chip .tag{font-family:var(--mono);font-size:.8em;white-space:nowrap}
   .next{font-family:var(--mono);font-weight:700;letter-spacing:.15em;font-size:clamp(13px,1.8vw,17px);color:var(--ink);background:var(--rose);
@@ -142,7 +148,6 @@
     <p class="now" id="now">Scanning shuru… 🔍</p>
     <div class="chips">
       <div class="chip h" id="chipH"><span>💖 Hijab ka pyaar</span><span class="tag" id="hTag">ALWAYS · #1 👑</span></div>
-      <div class="chip u" id="chipU"><span>🤝 Usama ki baat</span><span class="tag">PAKKI ✅</span></div>
     </div>
     <button class="next" id="nextBtn">AAGE CHALO 💌</button>
   </section>
@@ -286,24 +291,29 @@
     if(e.target.id==='nextBtn')return;go(e.clientX<window.innerWidth*0.3?cur-1:cur+1);});
   document.getElementById('nextBtn').addEventListener('click',function(){show(1);});
 
-  // auto scan: Usama ki baat 1 dafa, Hijab ka pyaar 4 dafa
-  var seq=['u','h','h','h','h'];
+  // auto scan: Hijab ka pyaar 3 dafa, phir line kheench ke UNLIMITED
+  var seq=['h','h','h'];
   var laser=document.getElementById('laser'),flash=document.getElementById('flash'),now=document.getElementById('now'),
-      chipH=document.getElementById('chipH'),chipU=document.getElementById('chipU'),hTag=document.getElementById('hTag');
+      chipH=document.getElementById('chipH'),hTag=document.getElementById('hTag');
   var hc=0,i=0;
   function step(){
     if(i>=seq.length){
-      now.innerHTML='Result: <b>Hijab ka pyaar hamesha #1</b> 👑';
-      hTag.textContent='ALWAYS ×'+hc+' 👑';
-      unlocked=true;document.getElementById('nextBtn').classList.add('show');hearts(14);return;
+      now.innerHTML='Ruko… ginti khatam ho gayi 😅';
+      hTag.innerHTML='<span class="strike" id="stk">×'+hc+'</span>';
+      setTimeout(function(){document.getElementById('stk').classList.add('done');},400);
+      setTimeout(function(){
+        hTag.insertAdjacentHTML('beforeend',' <span class="unl">UNLIMITED ♾️</span>');
+        chipH.classList.remove('bump');void chipH.offsetWidth;chipH.classList.add('bump');
+        now.innerHTML='Result: <b>Hijab ka pyaar ♾️</b> 👑';
+        unlocked=true;document.getElementById('nextBtn').classList.add('show');hearts(18);
+      },1100);return;
     }
     var t=seq[i];
-    now.innerHTML=t==='u'?'Scanning: Usama ki baat… 🔍':'Scanning: Hijab ka pyaar… 🔍 ('+(hc+1)+')';
+    now.innerHTML='Scanning: Hijab ka pyaar… 🔍 ('+(hc+1)+')';
     laser.classList.remove('go');void laser.offsetWidth;laser.classList.add('go');
     setTimeout(function(){
       flash.classList.remove('hit');void flash.offsetWidth;flash.classList.add('hit');
-      if(t==='u'){chipU.classList.add('show');now.innerHTML='Usama ki baat → <b>PAKKI ✅</b>';}
-      else{hc++;chipH.classList.add('show');chipH.classList.remove('bump');void chipH.offsetWidth;chipH.classList.add('bump');
+      {hc++;chipH.classList.add('show');chipH.classList.remove('bump');void chipH.offsetWidth;chipH.classList.add('bump');
         hTag.textContent='ALWAYS ×'+hc+' · #1 👑';now.innerHTML='Hijab ka pyaar → <b>ALWAYS 💖</b>';hearts(4);}
       i++;setTimeout(step,900);
     },1600);
