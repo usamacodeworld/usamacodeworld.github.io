@@ -64,6 +64,15 @@
   .rrow:last-child{border-bottom:none;padding-bottom:0}
   .rrow b{font-family:var(--mono);font-size:.85em;white-space:nowrap}
   .rrow .ok{color:var(--mint)} .rrow .no{color:var(--rose)}
+  .photos{gap:clamp(12px,2.2vh,28px)}
+  .photos .big{font-size:clamp(28px,4.4vw,64px)}
+  .pics{display:flex;gap:clamp(16px,3vw,48px);align-items:center;justify-content:center;flex-wrap:wrap}
+  .pol{background:var(--cream);padding:10px 10px 12px;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.45);width:min(44vw,520px)}
+  .pol img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:3px}
+  .pol figcaption{font-family:var(--hand);color:var(--ink);font-size:clamp(20px,2.4vw,32px);text-align:center;margin-top:6px}
+  .p1{rotate:-3deg}.p2{rotate:2.5deg}
+  @media (max-width:760px){.pics{flex-direction:column;gap:14px}.pol{width:min(80vw,360px)}.p2{margin-left:12vw}.p1{margin-right:10vw}}
+  @media (max-width:760px) and (max-height:700px){.pol{width:min(66vw,300px)}}
   .slide.on .up{animation:up .9s ease-out both}
   .slide.on .d1{animation-delay:.1s}.slide.on .d2{animation-delay:.7s}.slide.on .d3{animation-delay:1.3s}
   .slide.on .d4{animation-delay:1.9s}.slide.on .d5{animation-delay:2.5s}.slide.on .d6{animation-delay:3.1s}
@@ -153,6 +162,17 @@
     <p class="big up d2">Tum meri muskurahat ki <i>wajah</i> ho.</p>
     <p class="body up d3">Wo lunch breaks, tumhari coffee (chai nahi, pata hai mujhe 😄), tumhara mujhe SEO, campaigns aur reports sikhana…</p>
     <p class="lead up d4">Par sab se zyada tumne ye sikhaya ke kisi ka dil se hona kya hota hai. 💗</p>
+  </section>
+
+  <!-- 3b · photos -->
+  <section class="slide photos">
+    <p class="eyebrow up d1">HUM DONO 📸</p>
+    <p class="big up d1">Hum saath mein kitne <i>pyare</i> lagte hain na? 🥹💕</p>
+    <div class="pics">
+      <figure class="pol p1 up d2"><img src="us1.jpg" alt="Usama aur Hijab"><figcaption>Meri favourite tasveer 🤍</figcaption></figure>
+      <figure class="pol p2 up d3"><img src="us2.jpg" alt="Usama aur Hijab"><figcaption>Tumhari muskurahat 🌸</figcaption></figure>
+    </div>
+    <p class="body up d4">Jab bhi ye tasveerein dekhta hoon, dil kehta hai: ye jodi Rab ne khud banayi hai. ✨</p>
   </section>
 
   <!-- 4 -->
