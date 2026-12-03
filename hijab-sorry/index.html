@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ur-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sorry Hijab 🥺🧸</title>
+<meta name="description" content="Ek teddy tumse kuch kehna chahta hai… 🧸">
+<meta property="og:title" content="Sorry Hijab 🥺🧸">
+<meta property="og:description" content="Ek teddy tumse kuch kehna chahta hai… 🧸">
+<meta name="theme-color" content="#FFE4EA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700&family=Caveat:wght@700&display=swap">
+<style>
+  :root{--bg1:#FFE4EA;--bg2:#FFF4E6;--pink:#FF7FA0;--deep:#E2557B;--ink:#4A2330;--brown:#B07A4F;--brown2:#8C5A35;--cream:#F3D3B0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden;-webkit-tap-highlight-color:transparent}
+  body{background:linear-gradient(160deg,var(--bg1),var(--bg2));color:var(--ink);font-family:'Nunito',Arial,sans-serif}
+
+  .floaty{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .floaty span{position:absolute;bottom:-50px;opacity:0;animation:fu linear forwards}
+  @keyframes fu{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:.85}100%{transform:translateY(-115vh) rotate(30deg);opacity:0}}
+
+  .scene{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+    padding:28px 24px max(40px,env(safe-area-inset-bottom));gap:16px;z-index:1;
+    opacity:0;visibility:hidden;transform:scale(.96);transition:opacity .6s,transform .6s,visibility 0s linear .6s}
+  .scene.on{opacity:1;visibility:visible;transform:none;transition:opacity .6s,transform .6s,visibility 0s}
+
+  h1{font-family:'Fredoka',Arial,sans-serif;font-weight:700;font-size:clamp(40px,11vw,84px);line-height:1.05;color:var(--deep)}
+  h2{font-family:'Fredoka',Arial,sans-serif;font-weight:600;font-size:clamp(28px,7.5vw,54px);line-height:1.15;color:var(--deep)}
+  p.t{font-size:clamp(18px,4.6vw,26px);line-height:1.5;max-width:620px}
+  .hand{font-family:'Caveat','Brush Script MT',cursive;font-size:clamp(28px,7vw,44px);color:var(--deep)}
+  .tap{font-size:14px;letter-spacing:.15em;color:var(--deep);opacity:.7;animation:blink 1.6s infinite}
+  @keyframes blink{50%{opacity:.25}}
+
+  .teddy{width:min(62vw,300px);height:auto;filter:drop-shadow(0 14px 18px rgba(140,90,53,.25))}
+  .bob{animation:bob 2.4s ease-in-out infinite}
+  @keyframes bob{50%{transform:translateY(-8px) rotate(-1.5deg)}}
+  .tear{animation:tear 1.6s ease-in infinite}
+  .tear.b{animation-delay:.8s}
+  @keyframes tear{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(46px);opacity:0}}
+
+  .lines{display:flex;flex-direction:column;gap:12px;width:min(92vw,560px)}
+  .line{background:#fff;border-radius:22px;padding:14px 18px;font-size:clamp(17px,4.4vw,23px);line-height:1.4;
+    box-shadow:0 8px 22px rgba(226,85,123,.15);opacity:0;transform:translateY(16px) scale(.96)}
+  .scene.on .line{animation:pop .55s cubic-bezier(.2,1.4,.4,1) both}
+  .scene.on .line:nth-child(1){animation-delay:.2s}.scene.on .line:nth-child(2){animation-delay:.9s}
+  .scene.on .line:nth-child(3){animation-delay:1.6s}.scene.on .line:nth-child(4){animation-delay:2.3s}
+  .scene.on .line:nth-child(5){animation-delay:3s}
+  @keyframes pop{to{opacity:1;transform:none}}
+
+  .btns{position:relative;display:flex;gap:18px;justify-content:center;align-items:center;min-height:70px;width:100%}
+  .btn{font-family:'Fredoka',Arial,sans-serif;font-weight:600;font-size:22px;border:none;border-radius:999px;padding:16px 34px;cursor:pointer;transition:transform .2s}
+  .yes{background:var(--pink);color:#fff;box-shadow:0 10px 24px rgba(226,85,123,.35);animation:pulse 1.8s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,127,160,.6)}70%{box-shadow:0 0 0 18px rgba(255,127,160,0)}100%{box-shadow:0 0 0 0 rgba(255,127,160,0)}}
+  .no{background:#fff;color:var(--ink);border:2px solid #f3c2cf;transition:left .25s,top .25s,transform .2s}
+  .no.run{position:fixed;z-index:5}
+  .noMsg{min-height:1.6em;font-size:18px;color:var(--deep);font-weight:700}
+
+  .hug{font-size:clamp(70px,20vw,120px);animation:bob 1.5s ease-in-out infinite}
+</style>
+</head>
+<body>
+<div class="floaty" id="floaty"></div>
+
+<!-- 1 -->
+<section class="scene on" id="s1">
+  <svg class="teddy bob" viewBox="0 0 300 330" aria-label="Sad teddy bear holding a sorry sign">
+    <circle cx="80" cy="62" r="34" fill="#B07A4F"/><circle cx="80" cy="62" r="18" fill="#F3D3B0"/>
+    <circle cx="220" cy="62" r="34" fill="#B07A4F"/><circle cx="220" cy="62" r="18" fill="#F3D3B0"/>
+    <ellipse cx="150" cy="255" rx="88" ry="72" fill="#B07A4F"/>
+    <ellipse cx="150" cy="268" rx="52" ry="44" fill="#F3D3B0"/>
+    <circle cx="150" cy="120" r="88" fill="#B07A4F"/>
+    <ellipse cx="150" cy="150" rx="40" ry="31" fill="#F3D3B0"/>
+    <path d="M108 112 q10 -8 20 0" stroke="#4A2330" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M172 112 q10 -8 20 0" stroke="#4A2330" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="150" cy="140" rx="12" ry="9" fill="#4A2330"/>
+    <path d="M136 166 q14 -12 28 0" stroke="#4A2330" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="104" cy="148" r="10" fill="#FF9BB3" opacity=".7"/><circle cx="196" cy="148" r="10" fill="#FF9BB3" opacity=".7"/>
+    <path class="tear" d="M114 122 q-6 10 0 14 q6 -4 0 -14z" fill="#7CC6FF"/>
+    <path class="tear b" d="M186 122 q-6 10 0 14 q6 -4 0 -14z" fill="#7CC6FF"/>
+    <rect x="70" y="200" width="160" height="72" rx="14" fill="#fff" stroke="#FF7FA0" stroke-width="5"/>
+    <text x="150" y="248" text-anchor="middle" font-family="Fredoka, Arial, sans-serif" font-weight="700" font-size="33" fill="#E2557B">SORRY</text>
+    <ellipse cx="72" cy="236" rx="22" ry="18" fill="#8C5A35"/><ellipse cx="228" cy="236" rx="22" ry="18" fill="#8C5A35"/>
+    <ellipse cx="105" cy="318" rx="30" ry="14" fill="#8C5A35"/><ellipse cx="195" cy="318" rx="30" ry="14" fill="#8C5A35"/>
+  </svg>
+  <h1>Sorry Hijab 🥺</h1>
+  <p class="t">Ye teddy bohat udaas hai… kyunki Usama ne aaj tumhara dil dukhaya. 🧸💔</p>
+  <p class="tap">TAP KARO 👆</p>
+</section>
+
+<!-- 2 -->
+<section class="scene" id="s2">
+  <h2>Main sach mein sorry hoon 🙇‍♂️</h2>
+  <div class="lines">
+    <div class="line">🥺 Aaj meri baaton se tumhein hurt hua, aur ye mujhe andar tak chubh raha hai.</div>
+    <div class="line">💔 Tumhein dukh dena kabhi meri neeyat nahi thi. Kabhi bhi nahi.</div>
+    <div class="line">🙈 Ghalti meri hai, poori ki poori. Koi bahana nahi.</div>
+    <div class="line">🧸 Tumhari naraazgi se meri duniya bilkul khaamosh ho gayi hai.</div>
+    <div class="line">🌸 Tum muskurati ho to sab theek lagta hai. Bas wo muskurahat wapas chahiye.</div>
+  </div>
+  <p class="tap">AAGE 👆</p>
+</section>
+
+<!-- 3 -->
+<section class="scene" id="s3">
+  <svg class="teddy bob" viewBox="0 0 300 330" aria-label="Teddy bear holding its ears saying sorry">
+    <circle cx="80" cy="62" r="34" fill="#B07A4F"/><circle cx="80" cy="62" r="18" fill="#F3D3B0"/>
+    <circle cx="220" cy="62" r="34" fill="#B07A4F"/><circle cx="220" cy="62" r="18" fill="#F3D3B0"/>
+    <ellipse cx="150" cy="255" rx="88" ry="72" fill="#B07A4F"/>
+    <ellipse cx="150" cy="268" rx="52" ry="44" fill="#F3D3B0"/>
+    <path d="M78 230 Q40 150 70 80" stroke="#8C5A35" stroke-width="34" fill="none" stroke-linecap="round"/>
+    <path d="M222 230 Q260 150 230 80" stroke="#8C5A35" stroke-width="34" fill="none" stroke-linecap="round"/>
+    <circle cx="150" cy="120" r="88" fill="#B07A4F"/>
+    <ellipse cx="150" cy="150" rx="40" ry="31" fill="#F3D3B0"/>
+    <path d="M106 116 l16 -6 M106 104 l16 6" stroke="#4A2330" stroke-width="5" stroke-linecap="round"/>
+    <path d="M194 116 l-16 -6 M194 104 l-16 6" stroke="#4A2330" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="150" cy="140" rx="12" ry="9" fill="#4A2330"/>
+    <path d="M138 168 q12 -10 24 0" stroke="#4A2330" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="104" cy="150" r="11" fill="#FF9BB3" opacity=".8"/><circle cx="196" cy="150" r="11" fill="#FF9BB3" opacity=".8"/>
+    <circle cx="70" cy="78" r="20" fill="#8C5A35"/><circle cx="230" cy="78" r="20" fill="#8C5A35"/>
+    <ellipse cx="105" cy="318" rx="30" ry="14" fill="#8C5A35"/><ellipse cx="195" cy="318" rx="30" ry="14" fill="#8C5A35"/>
+    <path d="M150 262 c-14 -16 -34 -2 -20 14 l20 18 l20 -18 c14 -16 -6 -30 -20 -14z" fill="#FF7FA0"/>
+  </svg>
+  <h2>Kaan pakad ke sorry 🙉</h2>
+  <p class="t">Main aur ye teddy dono kaan pakad ke khade hain. Jab tak tum maaf nahi karogi, hum yahin rahenge. 🥺</p>
+  <p class="hand">Please Hijab, naraz mat ho na… 🤍</p>
+  <p class="tap">AAGE 👆</p>
+</section>
+
+<!-- 4 -->
+<section class="scene" id="s4">
+  <p style="font-size:64px">🧸🥺</p>
+  <h2>Maaf kar do na, Hijab?</h2>
+  <p class="t">Pakka wada, aage se apni baaton ka bohat khayal rakhunga. 🤞</p>
+  <div class="btns">
+    <button class="btn yes" id="yes">Haan, maaf kiya 💖</button>
+    <button class="btn no" id="no">Nahi 😤</button>
+  </div>
+  <p class="noMsg" id="noMsg"></p>
+</section>
+
+<!-- 5 -->
+<section class="scene" id="s5">
+  <p class="hug">🧸🤗</p>
+  <h1>Thank you Hijab! 💖</h1>
+  <p class="t">Tum duniya ki sab se pyari ho. Teddy ki taraf se ek bohat bara sa jhappi. 🫂</p>
+  <p class="hand">Ab muskura do please 😊🌸</p>
+  <p class="hand" style="font-size:clamp(24px,6vw,36px)">— Tumhara Usama 🤍</p>
+</section>
+
+<script>
+(function(){
+  var fl=document.getElementById('floaty');
+  function rain(n,set){for(var k=0;k<n;k++)(function(k){setTimeout(function(){var h=document.createElement('span');
+    h.textContent=set[Math.floor(Math.random()*set.length)];h.style.left=Math.random()*95+'%';h.style.fontSize=(18+Math.random()*24)+'px';
+    h.style.animationDuration=(4+Math.random()*3)+'s';fl.appendChild(h);setTimeout(function(){h.remove()},7500);},k*160);})(k);}
+  var soft=['🧸','💗','🌸','🤍','🥺'],party=['💖','🧸','🎀','🌸','✨','💕','🤗','🌷'];
+  rain(10,soft); setInterval(function(){rain(3,soft)},3500);
+
+  var cur=1,max=4;
+  function go(n){document.getElementById('s'+cur).classList.remove('on');cur=n;document.getElementById('s'+cur).classList.add('on');}
+  document.addEventListener('click',function(e){
+    if(e.target.closest('button'))return;
+    if(cur<max)go(cur+1);
+  });
+
+  var no=document.getElementById('no'),msg=document.getElementById('noMsg'),tries=0;
+  var lines=['Pakka? 🥺','Teddy ro dega 😭','Please please please 🙏','Itni naraz? 🥹','Dil toot jayega 💔','Achha ek aur chance? 🧸','Button bhi bhaag raha hai, maaf kar do na 😅'];
+  function dodge(e){
+    if(e){e.preventDefault();e.stopPropagation();}
+    tries++;
+    msg.textContent=lines[(tries-1)%lines.length];
+    var r=no.getBoundingClientRect(),vw=window.innerWidth,vh=window.innerHeight;
+    no.classList.add('run');
+    var x=20+Math.random()*(vw-r.width-40),y=80+Math.random()*(vh-r.height-160);
+    no.style.left=x+'px';no.style.top=y+'px';
+    var s=Math.max(.45,1-tries*.08);no.style.transform='scale('+s+')';
+    var yes=document.getElementById('yes');yes.style.transform='scale('+Math.min(1.5,1+tries*.07)+')';
+  }
+  no.addEventListener('mouseenter',dodge);
+  no.addEventListener('touchstart',dodge,{passive:false});
+  no.addEventListener('click',dodge);
+
+  document.getElementById('yes').addEventListener('click',function(e){
+    e.stopPropagation();no.style.display='none';go(5);rain(40,party);
+    setInterval(function(){rain(6,party)},2500);
+  });
+})();
+</script>
+</body>
+</html>
