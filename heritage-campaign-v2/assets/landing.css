@@ -66,8 +66,8 @@ body.hhs-lp-page #rmp_menu_trigger-1,body.hhs-lp-page .rmp_menu_trigger,body.hhs
 
 /* Hero: copy on white, form on a linen panel that runs to the right edge */
 .hhs-hero{position:relative;background:var(--linen);overflow:hidden}
-.hhs-hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:0;align-items:stretch}
-.hhs-hero-copy{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-start;min-height:640px;padding:80px 64px 64px 0;color:#fff}
+.hhs-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:0;align-items:stretch}
+.hhs-hero-copy{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-start;min-height:640px;padding:80px 56px 64px 0;color:#fff}
 /* Photo fills the left half, from the screen edge to the form panel */
 .hhs-hero-photo{position:absolute;z-index:-1;top:0;bottom:0;right:0;left:calc((100vw - min(1200px,90vw)) / -2);background:var(--ink);overflow:hidden}
 .hhs-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
@@ -82,7 +82,7 @@ body.hhs-lp-page #rmp_menu_trigger-1,body.hhs-lp-page .rmp_menu_trigger,body.hhs
 .hhs-hero-copy .hhs-byline{color:rgba(255,255,255,.78)}
 .hhs-hero-copy .hhs-byline strong{color:#fff}
 .hhs-hero-copy .hhs-byline-photo{background:rgba(255,255,255,.15);box-shadow:0 0 0 2px rgba(255,255,255,.7)}
-.hhs-hero-form{background:var(--linen);padding:56px 0 56px 48px;display:flex;align-items:center}
+.hhs-hero-form{background:var(--linen);padding:56px 0 56px 40px;display:flex;align-items:center}
 .hhs-kicker{display:flex;align-items:center;gap:12px;color:var(--gold-text);font:600 14.5px/1.3 var(--sans);margin-bottom:26px!important}
 .hhs-kicker::before{content:"";width:36px;height:1px;background:var(--gold)}
 .hhs-lp .hhs-headline{font-size:clamp(40px,4.2vw,60px);line-height:1.04;letter-spacing:-.022em;max-width:15ch;font-weight:500}
@@ -98,7 +98,7 @@ body.hhs-lp-page #rmp_menu_trigger-1,body.hhs-lp-page .rmp_menu_trigger,body.hhs
 .hhs-byline-photo.hhs-noimg{display:none}
 
 /* Form card */
-.hhs-card{width:100%;background:#fff;border:1px solid var(--line);border-radius:6px;padding:34px 32px 26px;box-shadow:0 1px 2px rgba(42,37,32,.04),0 18px 40px -18px rgba(42,37,32,.18);scroll-margin-top:110px}
+.hhs-card{width:100%;background:#fff;border:1px solid var(--line);border-radius:6px;padding:38px 40px 28px;box-shadow:0 1px 2px rgba(42,37,32,.04),0 18px 40px -18px rgba(42,37,32,.18);scroll-margin-top:110px}
 .hhs-lp .hhs-card-title{font-size:30px;line-height:1.15}
 .hhs-card-intro{margin-top:8px!important;color:var(--mute);font-size:15.5px;line-height:1.55}
 .hhs-card-call{margin-top:16px!important;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px;color:var(--mute);text-align:center}
