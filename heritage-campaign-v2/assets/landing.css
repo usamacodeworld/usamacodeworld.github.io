@@ -1,0 +1,222 @@
+/* Heritage Hand and Plastic Surgery — campaign landing page (v2)
+   Calm, editorial, white with one linen panel. Brand walnut + gold from the logo. No motion. */
+.hhs-lp{
+	--paper:#ffffff;
+	--linen:#f4f1eb;
+	--ink:#2a2520;
+	--ink-2:#46403a;
+	--gold:#a68b45;
+	--gold-text:#7d6830;
+	--mute:#5f5850;
+	--line:#e4ded2;
+	--serif:"Newsreader", Georgia, "Times New Roman", serif;
+	--sans:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+	font:400 17px/1.65 var(--sans);
+	color:var(--ink);
+	background:var(--paper);
+	-webkit-font-smoothing:antialiased;
+}
+.hhs-lp *,.hhs-lp *::before,.hhs-lp *::after{box-sizing:border-box}
+.hhs-lp img{max-width:100%;display:block}
+.hhs-lp a{color:inherit}
+.hhs-lp h1,.hhs-lp h2,.hhs-lp h3{font-family:var(--serif);font-weight:500;line-height:1.12;margin:0;letter-spacing:-.01em;color:var(--ink);text-transform:none}
+.hhs-lp p{margin:0}
+.hhs-lp :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.hhs-wrap{width:min(1200px,90vw);margin:0 auto}
+body.hhs-lp-page{margin:0;background:#fff}
+html:has(.hhs-lp){scroll-behavior:smooth}
+body.hhs-lp-page #rmp_menu_trigger-1,body.hhs-lp-page .rmp_menu_trigger,body.hhs-lp-page #rmp-container-1{display:none!important}
+
+/* Buttons */
+.hhs-lp-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:4px;font:600 15.5px/1 var(--sans);letter-spacing:.005em;text-decoration:none!important;border:0;cursor:pointer;transition:background-color .2s,color .2s,box-shadow .2s}
+.hhs-btn-ink{background:var(--ink);color:#fff!important}
+.hhs-btn-ink:hover{background:var(--ink-2)}
+.hhs-btn-line{background:transparent;color:var(--ink)!important;box-shadow:inset 0 0 0 1px var(--ink)}
+.hhs-btn-line:hover{background:var(--linen)}
+
+/* Top bar */
+.hhs-top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.hhs-top .hhs-wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}
+.hhs-logo img{height:48px;width:auto}
+.hhs-offices{display:flex;gap:18px;margin-left:auto;padding-right:24px;border-right:1px solid var(--line)}
+.hhs-lp a.hhs-office{display:flex;align-items:flex-start;gap:7px;color:var(--mute);font:500 13.5px/1.4 var(--sans);text-decoration:none}
+.hhs-office svg{flex:0 0 16px;margin-top:2px;color:var(--gold)}
+.hhs-office .hhs-comma{display:none}
+.hhs-lp a.hhs-office:hover{color:var(--ink)}
+.hhs-lp a.hhs-office:hover span{text-decoration:underline}
+.hhs-top-call{display:flex;align-items:center;gap:22px}
+.hhs-top-call small{display:block;font-size:12.5px;color:var(--mute);text-align:right}
+.hhs-num{white-space:nowrap;font:600 19px/1.2 var(--sans);text-decoration:none!important;color:var(--ink)}
+.admin-bar .hhs-top{top:32px}
+@media(max-width:782px){.admin-bar .hhs-top{top:0}}
+@media(max-width:1000px){
+	.hhs-top .hhs-wrap{flex-wrap:wrap;row-gap:8px}
+	.hhs-offices{order:3;flex:1 1 100%;margin:0;padding:8px 0 0;border-right:0;border-top:1px solid var(--line);flex-wrap:wrap;gap:4px 18px}
+	.hhs-office .hhs-br{display:none}
+	.hhs-office .hhs-comma{display:inline}
+	.hhs-lp a.hhs-office{font-size:13px;align-items:center}
+	.hhs-office svg{margin-top:0}
+}
+@media(max-width:640px){
+	.hhs-top .hhs-wrap{gap:12px;padding:10px 0}
+	.hhs-top-call small,.hhs-top-call .hhs-lp-btn{display:none}
+	.hhs-num{font-size:16px}
+	.hhs-logo img{height:38px}
+}
+
+/* Hero: copy on white, form on a linen panel that runs to the right edge */
+.hhs-hero{position:relative;background:linear-gradient(90deg,var(--paper) 0,var(--paper) 58%,var(--linen) 58%,var(--linen) 100%)}
+.hhs-hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:0;align-items:stretch}
+.hhs-hero-copy{padding:88px 64px 88px 0;align-self:center}
+.hhs-hero-form{background:var(--linen);padding:56px 0 56px 48px;display:flex;align-items:center}
+.hhs-kicker{display:flex;align-items:center;gap:12px;color:var(--gold-text);font:600 14.5px/1.3 var(--sans);margin-bottom:26px!important}
+.hhs-kicker::before{content:"";width:36px;height:1px;background:var(--gold)}
+.hhs-lp .hhs-headline{font-size:clamp(42px,4.8vw,66px);line-height:1.04;letter-spacing:-.022em;max-width:15ch;font-weight:500}
+.hhs-subhead{margin-top:26px!important;font-size:19px;line-height:1.6;color:var(--mute);max-width:46ch}
+.hhs-facts{list-style:none;margin:44px 0 0;padding:26px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.hhs-facts li{display:flex;flex-direction:column;gap:2px}
+.hhs-facts strong{font:500 22px/1.2 var(--serif);color:var(--ink)}
+.hhs-facts span{font-size:14px;line-height:1.45;color:var(--mute)}
+.hhs-byline{display:flex;align-items:center;gap:14px;margin-top:34px;font-size:14.5px;line-height:1.45;color:var(--mute)}
+.hhs-byline strong{color:var(--ink);font-weight:600}
+.hhs-byline-photo{flex:0 0 56px;width:56px;height:56px;border-radius:50%;overflow:hidden;background:var(--linen)}
+.hhs-byline-photo img{width:100%;height:100%;object-fit:cover;object-position:top}
+.hhs-byline-photo.hhs-noimg{display:none}
+
+/* Form card */
+.hhs-card{width:100%;background:#fff;border:1px solid var(--line);border-radius:6px;padding:34px 32px 26px;box-shadow:0 1px 2px rgba(42,37,32,.04),0 18px 40px -18px rgba(42,37,32,.18);scroll-margin-top:110px}
+.hhs-lp .hhs-card-title{font-size:30px;line-height:1.15}
+.hhs-card-intro{margin-top:8px!important;color:var(--mute);font-size:15.5px;line-height:1.55}
+.hhs-card-call{margin-top:16px!important;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px;color:var(--mute);text-align:center}
+.hhs-card-call a{color:var(--ink);font-weight:600;text-decoration:none}
+.hhs-card-call a:hover{text-decoration:underline}
+
+/* Plugin form, restyled for this page */
+.hhs-card .hhs-form-wrap{max-width:none;margin:22px 0 0}
+.hhs-card .hhs-form{gap:14px 14px}
+.hhs-card .hhs-field label,.hhs-card .hhs-radio-group legend{font:600 13.5px/1.3 var(--sans);letter-spacing:.005em;margin-bottom:7px;color:var(--ink)}
+.hhs-card .hhs-field input,.hhs-card .hhs-field textarea,.hhs-card .hhs-field select{border:1px solid #d6cfc2;border-radius:4px;font:400 16px/1.4 var(--sans);color:var(--ink);padding:12px 14px;background:#fff}
+.hhs-card .hhs-field select{appearance:none;-webkit-appearance:none;padding-right:40px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='none' stroke='%237d6830' stroke-width='1.6' d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 15px center}
+.hhs-card .hhs-field input:focus,.hhs-card .hhs-field textarea:focus,.hhs-card .hhs-field select:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(166,139,69,.22)}
+.hhs-card .hhs-field textarea{height:88px;min-height:88px}
+.hhs-card .hhs-req{color:#9b2c1f}
+.hhs-card .hhs-radios{flex-direction:row;flex-wrap:wrap;gap:8px}
+.hhs-card .hhs-field .hhs-radio{display:inline-flex;width:auto;padding:9px 15px;border:1px solid #d6cfc2;border-radius:4px;font:500 14.5px/1.2 var(--sans);gap:8px;background:#fff;transition:border-color .15s,background-color .15s}
+.hhs-card .hhs-field .hhs-radio input{width:15px;height:15px;accent-color:var(--ink)}
+.hhs-card .hhs-radio:hover{border-color:var(--gold)}
+.hhs-card .hhs-radio:has(input:checked){border-color:var(--ink);background:var(--linen);font-weight:600}
+.hhs-card .hhs-btn{width:100%;padding:16px;font:600 16px/1 var(--sans);background:var(--ink);border-radius:4px;letter-spacing:.01em}
+.hhs-card .hhs-btn:hover{background:var(--ink-2)}
+.hhs-card .hhs-note{font-size:12.5px;color:var(--mute);line-height:1.45}
+.hhs-card .hhs-success{background:#f1f6ef;border-color:#c9dcc2;color:#2f5a25}
+
+/* Optional symptom and price shortcut */
+.hhs-lp .hhs-shortcut{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin:18px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:4px;background:var(--linen)}
+.hhs-lp .hhs-shortcut-copy{flex:1 1 240px;min-width:0}
+.hhs-lp .hhs-shortcut strong{display:block;margin-bottom:2px;font:600 15px/1.3 var(--sans)}
+.hhs-lp .hhs-shortcut p{color:var(--mute);font-size:14px;line-height:1.45}
+.hhs-lp .hhs-shortcut-btn{flex:0 0 auto;padding:11px 16px;font-size:14.5px;background:#fff}
+.hhs-lp .hhs-shortcut .hhs-shortcut-note{flex:1 1 100%;font-size:12.5px}
+
+/* Full-width photo */
+.hhs-band{margin:0;height:min(56vw,520px);background:var(--linen);overflow:hidden}
+.hhs-band img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+
+/* Sections */
+.hhs-block{padding:104px 0}
+.hhs-sec-head{max-width:600px}
+.hhs-sec-head h2{font-size:clamp(32px,3.4vw,46px);line-height:1.1}
+.hhs-sec-head p{margin-top:16px!important;color:var(--mute);font-size:18px;line-height:1.6}
+.hhs-noimg{background:var(--linen)!important}
+
+.hhs-split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:start}
+.hhs-benefits{display:grid;grid-template-columns:1fr 1fr;gap:40px 40px}
+.hhs-benefits div{padding-top:18px;border-top:1px solid var(--gold)}
+.hhs-lp .hhs-benefits h3{font-size:23px}
+.hhs-benefits p{margin-top:8px!important;color:var(--mute);font-size:15.5px;line-height:1.6}
+
+.hhs-vr{background:var(--linen)}
+.hhs-vr-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.hhs-vr-img{aspect-ratio:4/5;max-height:620px;overflow:hidden;border-radius:4px;background:#e9e4d9}
+.hhs-vr-img img{width:100%;height:100%;object-fit:cover}
+.hhs-vr-img.hhs-noimg{display:none}
+.hhs-vr-grid:has(.hhs-noimg){grid-template-columns:1fr}
+.hhs-vr-copy{max-width:520px}
+.hhs-lp .hhs-vr-copy h2{font-size:clamp(32px,3.4vw,46px)}
+.hhs-vr-copy p{margin-top:18px!important;color:var(--mute);font-size:18px;line-height:1.65}
+
+.hhs-cond-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:48px;margin-top:52px;border-top:1px solid var(--line)}
+.hhs-cond{padding:28px 0 30px;border-bottom:1px solid var(--line)}
+.hhs-lp .hhs-cond h3{font-size:22px}
+.hhs-cond p{margin-top:8px!important;color:var(--mute);font-size:15.5px;line-height:1.55}
+.hhs-cond-more{margin-top:30px!important;color:var(--mute);font-size:16px}
+.hhs-cond-more a{color:var(--ink);font-weight:600;text-underline-offset:3px}
+
+.hhs-steps{background:var(--linen)}
+.hhs-step-grid{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;counter-reset:hhs-s}
+.hhs-step-grid li{counter-increment:hhs-s;padding-top:22px;border-top:1px solid var(--ink)}
+.hhs-step-grid li::before{content:counter(hhs-s);display:block;font:500 44px/1 var(--serif);color:var(--gold);margin-bottom:18px}
+.hhs-lp .hhs-step-grid h3{font-size:23px}
+.hhs-step-grid p{margin-top:8px!important;color:var(--mute);font-size:15.5px;line-height:1.6}
+
+.hhs-doc-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:80px;align-items:center}
+.hhs-doc-photo{aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:var(--linen)}
+.hhs-doc-photo img{width:100%;height:100%;object-fit:cover;object-position:top}
+.hhs-doc-photo.hhs-noimg{display:none}
+.hhs-doc-grid:has(.hhs-noimg){grid-template-columns:1fr}
+.hhs-lp .hhs-doc-copy h2{font-size:clamp(34px,3.6vw,50px)}
+.hhs-doc-role{margin-top:8px!important;color:var(--gold-text);font-weight:600;font-size:15.5px}
+.hhs-doc-copy > p:not(.hhs-doc-role){margin-top:22px!important;color:var(--mute);font-size:18px;line-height:1.65;max-width:56ch}
+.hhs-creds{list-style:none;padding:0;margin:28px 0 0;border-top:1px solid var(--line)}
+.hhs-creds li{padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+
+.hhs-faq-grid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:72px;align-items:start}
+.hhs-faq-list{border-top:1px solid var(--line)}
+.hhs-faq details{border-bottom:1px solid var(--line)}
+.hhs-faq summary{cursor:pointer;list-style:none;padding:22px 44px 22px 0;position:relative;font:500 21px/1.35 var(--serif);color:var(--ink)}
+.hhs-faq summary::-webkit-details-marker{display:none}
+.hhs-faq summary::after{content:"+";position:absolute;right:4px;top:19px;font:300 28px/1 var(--sans);color:var(--gold)}
+.hhs-faq details[open] summary::after{content:"\2212"}
+.hhs-faq details p{padding:0 0 24px;color:var(--mute);max-width:64ch;font-size:16.5px}
+
+.hhs-final{text-align:center;padding:104px 0;border-top:1px solid var(--line)}
+.hhs-lp .hhs-final h2{font-size:clamp(34px,3.8vw,52px);max-width:18ch;margin:0 auto}
+.hhs-final p{margin:16px auto 0!important;color:var(--mute);max-width:48ch;font-size:18px}
+.hhs-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;justify-content:center}
+
+.hhs-foot{background:var(--linen);border-top:1px solid var(--line);color:var(--mute);font-size:14.5px;padding:34px 0}
+.hhs-foot .hhs-wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.hhs-foot-logo{height:40px;width:auto}
+.hhs-foot-info{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.hhs-foot a{color:var(--ink);text-decoration:none}
+.hhs-foot a:hover{text-decoration:underline}
+
+.hhs-callbar{display:none}
+
+@media(max-width:1000px){
+	.hhs-hero{background:var(--paper)}
+	.hhs-hero-grid{grid-template-columns:1fr}
+	.hhs-hero-copy{padding:56px 0 40px}
+	.hhs-hero-form{margin:0 -5vw;padding:32px 5vw 40px}
+	.hhs-split,.hhs-vr-grid,.hhs-doc-grid,.hhs-faq-grid{grid-template-columns:1fr;gap:44px}
+	.hhs-cond-grid{grid-template-columns:1fr 1fr}
+	.hhs-step-grid{grid-template-columns:1fr;gap:36px}
+	.hhs-vr-img{aspect-ratio:16/11}
+	.hhs-doc-photo{max-width:420px}
+	.hhs-block,.hhs-final{padding:72px 0}
+	.hhs-callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;border-top:1px solid var(--line)}
+	.hhs-callbar a{flex:1;padding:15px;text-align:center;font:600 15px/1 var(--sans);text-decoration:none;background:#fff;color:var(--ink)}
+	.hhs-callbar a + a{background:var(--ink);color:#fff}
+	.hhs-lp{padding-bottom:50px}
+}
+@media(max-width:640px){
+	.hhs-lp .hhs-headline{font-size:40px}
+	.hhs-subhead{font-size:17px}
+	.hhs-facts{grid-template-columns:1fr;gap:14px;margin-top:32px}
+	.hhs-facts li{flex-direction:row;align-items:baseline;gap:8px}
+	.hhs-facts strong{font-size:19px}
+	.hhs-benefits,.hhs-cond-grid{grid-template-columns:1fr}
+	.hhs-card{padding:26px 20px 20px}
+	.hhs-foot-info{align-items:flex-start}
+}
+@media(prefers-reduced-motion:reduce){html:has(.hhs-lp){scroll-behavior:auto}}
