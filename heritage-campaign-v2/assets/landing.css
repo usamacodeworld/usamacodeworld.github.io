@@ -67,11 +67,11 @@ body.hhs-lp-page #rmp_menu_trigger-1,body.hhs-lp-page .rmp_menu_trigger,body.hhs
 /* Hero: copy on white, form on a linen panel that runs to the right edge */
 .hhs-hero{position:relative;background:var(--linen);overflow:hidden}
 .hhs-hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:0;align-items:stretch}
-.hhs-hero-copy{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:680px;padding:150px 64px 60px 0;color:#fff}
+.hhs-hero-copy{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-start;min-height:640px;padding:80px 64px 64px 0;color:#fff}
 /* Photo fills the left half, from the screen edge to the form panel */
 .hhs-hero-photo{position:absolute;z-index:-1;top:0;bottom:0;right:0;left:calc((100vw - min(1200px,90vw)) / -2);background:var(--ink);overflow:hidden}
 .hhs-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
-.hhs-hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(28,24,20,.92) 0%,rgba(28,24,20,.8) 45%,rgba(28,24,20,.35) 80%,rgba(28,24,20,.12) 100%)}
+.hhs-hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,24,20,.9) 0%,rgba(28,24,20,.82) 45%,rgba(28,24,20,.5) 80%,rgba(28,24,20,.3) 100%)}
 .hhs-hero-copy .hhs-kicker{color:#e3cf95}
 .hhs-hero-copy .hhs-kicker::before{background:#e3cf95}
 .hhs-lp .hhs-hero-copy .hhs-headline{color:#fff}
@@ -203,9 +203,15 @@ body.hhs-lp-page #rmp_menu_trigger-1,body.hhs-lp-page .rmp_menu_trigger,body.hhs
 
 .hhs-callbar{display:none}
 
+@media(min-width:1001px) and (max-height:860px){
+	.hhs-hero-copy{padding-top:56px}
+	.hhs-lp .hhs-headline{font-size:clamp(40px,3.8vw,52px)}
+	.hhs-subhead{font-size:17.5px}
+	.hhs-card{padding:28px 28px 22px}
+}
 @media(max-width:1000px){
 	.hhs-hero-grid{grid-template-columns:1fr}
-	.hhs-hero-copy{min-height:0;padding:150px 0 40px}
+	.hhs-hero-copy{min-height:0;padding:64px 0 44px}
 	.hhs-hero-photo{left:-5vw;right:-5vw}
 	.hhs-hero-photo::after{background:linear-gradient(0deg,rgba(28,24,20,.93) 0%,rgba(28,24,20,.84) 60%,rgba(28,24,20,.55) 100%)}
 	.hhs-hero-form{margin:0 -5vw;padding:32px 5vw 40px}
