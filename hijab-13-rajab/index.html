@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ur-Latn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13 Rajab Mubarak, Hijab</title>
+<meta name="robots" content="noindex,nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Emerald night, gold light, rose accent. One palette in both themes. */
+:root{color-scheme:dark;--night:#06352f;--deep:#032420;--panel:#0b4a41;--gold:#f3cd74;--cream:#fdf4dd;--soft:#c6ddd2;--rose:#ff8fa3}
+*{box-sizing:border-box;min-width:0;margin:0}
+html,body{height:100%}
+body{background:linear-gradient(#042b2a,#0b5a4c 75%,#137060);background-color:var(--night);color:var(--cream);font:16.5px/1.55 Figtree,system-ui,sans-serif;overflow:hidden}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(34px,8.5vw,50px)}h2{font-size:clamp(27px,7vw,38px)}
+p{color:var(--soft)}
+button{font:700 16px Figtree,system-ui,sans-serif;color:inherit;cursor:pointer;border:0;background:none;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.ur{font-family:'Noto Nastaliq Urdu',serif;color:var(--gold);line-height:2.1;font-size:clamp(21px,5.6vw,30px)}
+.go{background:var(--gold);color:#3a2703;padding:13px 26px;border-radius:99px;min-height:48px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#sky,#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#fx{z-index:9}
+#scene{position:fixed;left:0;bottom:0;width:100%;height:44vh;transition:opacity .8s;pointer-events:none}
+body.dim #scene{opacity:.2}
+#glow{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity .8s;background:radial-gradient(80% 55% at 50% 100%,#f3cd7466,transparent)}
+.app{position:relative;z-index:2;height:100dvh;max-width:580px;margin:auto;display:flex;flex-direction:column}
+.stage{position:relative;flex:1}
+section{position:absolute;inset:0;padding:18px 22px;display:flex;flex-direction:column;justify-content:safe center;gap:16px;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .5s,transform .5s,visibility .5s}
+section.on{opacity:1;visibility:visible;transform:none}
+.open{justify-content:flex-start;align-items:center;text-align:center;padding-bottom:36vh;gap:12px}
+.moon{flex:none;width:clamp(76px,14vh,124px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 62% 32%,#d9bd7c 0 7%,transparent 8%),radial-gradient(circle at 36% 60%,#dfc588 0 10%,transparent 11%),radial-gradient(circle at 66% 70%,#dcc182 0 5%,transparent 6%),linear-gradient(100deg,#b99b5b,#fbeabb 22%,#fff6d9);box-shadow:0 0 70px 12px #f3cd7455}
+nav{display:flex;align-items:center;justify-content:space-between;padding:8px 20px 18px}
+nav button{width:48px;height:48px;border-radius:50%;background:var(--panel);font-size:20px}
+nav button:disabled{opacity:.3}
+nav .ready{background:var(--gold);color:#3a2703}
+#say{flex:1;text-align:center;font-size:15px;padding:0 10px;color:var(--cream)}
+</style>
+<canvas id="sky"></canvas>
+<svg id="scene" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Khana Kaaba, chandni raat mein">
+  <defs>
+    <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9dcb6"/><stop offset="1" stop-color="#a9a27f"/></linearGradient>
+    <linearGradient id="gd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c7963a"/><stop offset=".6" stop-color="#f8dc8f"/><stop offset="1" stop-color="#dcae52"/></linearGradient>
+    <pattern id="ar" width="50" height="90" patternUnits="userSpaceOnUse" y="225"><path d="M9 90V42Q9 20 25 12Q41 20 41 42V90z" fill="#ffd98a" opacity=".55"/></pattern>
+    <g id="mn"><path d="M-13 300V120h26v180zM-10 114V58h20v56zM-7 52V18H7v34zM0-22Q10-2 8 12H-8Q-10-2 0-22z" fill="#1c7d6b"/><path d="M-19 112h38v9h-38zM-14 50h28v8h-28z" fill="#f3cd74"/></g>
+  </defs>
+  <use href="#mn" x="180" y="26"/><use href="#mn" x="560" y="20"/><use href="#mn" x="1040" y="20"/><use href="#mn" x="1420" y="26"/>
+  <rect y="215" width="1600" height="110" fill="#125f52"/><rect y="225" width="1600" height="90" fill="url(#ar)"/><rect y="211" width="1600" height="6" fill="#e2bb66"/>
+  <rect y="312" width="1600" height="90" fill="url(#fl)"/>
+  <ellipse cx="800" cy="364" rx="330" ry="30" fill="none" stroke="#fff6dd" stroke-width="3" opacity=".6"/>
+  <path d="M690 356L880 372 1010 350 1090 358 900 392z" fill="#5d6a53" opacity=".55"/>
+  <path d="M690 128L870 116V372L690 354z" fill="#171412"/><path d="M870 116L945 130V350L870 372z" fill="#2c2722"/>
+  <path d="M690 128L765 119 945 130 870 116z" fill="#4b433a"/>
+  <path d="M690 176L870 168V198L690 203z" fill="url(#gd)"/><path d="M870 168L945 177V204L870 198z" fill="#b98a35"/>
+  <path d="M700 190l12-7 12 6 12-7 12 6 12-7 12 6 12-7 12 6 12-7 12 6 12-7 12 6 12-7 12 6" fill="none" stroke="#6b4a12" stroke-width="2.5"/>
+  <path d="M812 252L850 251V344L812 340z" fill="url(#gd)"/><path d="M831 252V342M818 262h26M818 296h26" stroke="#7a5615" stroke-width="2"/>
+  <path d="M686 354L870 372 948 350V358L870 382 686 363z" fill="#d8cda8"/>
+</svg>
+<div id="glow"></div><canvas id="fx"></canvas>
+<div class="app"><main class="stage">
+
+<section class="open on">
+  <div class="moon"></div>
+  <div class="ur" lang="ur" dir="rtl">جشنِ مولودِ کعبہ مبارک</div>
+  <h1>Hijab, aaj ki raat aap ki Eid hai</h1>
+  <p>Chand bhi time se pehle taiyar ho gaya. Kaam Choor bhi, jo ziada bari baat hai.</p>
+  <button class="go" id="start">Bismillah karein</button>
+</section>
+
+<style>
+.lamps{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 10px}
+.lamp{width:62px;height:88px;padding:0}
+.lamp svg{width:100%;height:100%;overflow:visible}
+.lamp .g{fill:#174f47;transition:fill .4s}.lamp .f,.lamp .h{opacity:0;transition:opacity .4s}
+.lamp.lit .g{fill:#ffdf8d}.lamp.lit .f{opacity:1}.lamp.lit .h{opacity:.3}
+.lamp.lit{animation:sw 3.2s ease-in-out infinite;transform-origin:50% 0}
+@keyframes sw{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.c{text-align:center}
+</style>
+<section>
+  <h2 class="c">13 Rajab hai, to 13 chiragh</h2>
+  <p class="c">Har lantern par tap karein aur raat ko roshan karein.</p>
+  <div class="lamps" id="lamps"></div>
+  <p class="c" id="count" aria-live="polite">0 / 13 roshan</p>
+</section>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fact{min-height:156px;border-radius:18px;padding:14px;background:var(--panel);display:grid;place-items:center;text-align:center;font-weight:500;font-size:15px;line-height:1.4;transition:background .3s,color .3s}
+.fact b{font:400 21px/1.2 Marcellus,Georgia,serif;color:var(--gold)}
+.fact small{display:block;font:500 13px Figtree,sans-serif;color:var(--soft);margin-top:8px}
+.fact.up{background:var(--cream);color:#123b34}
+</style>
+<section>
+  <h2>Yeh din itna khaas kyun hai</h2>
+  <p>Kaam Choor ne parh kar likha hai. Ghalti ho to teacher sahab correct kar dein.</p>
+  <div class="facts" id="facts"></div>
+</section>
+
+<style>
+.saying{background:var(--cream);color:#123b34;border-radius:22px;padding:30px 24px;min-height:210px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.saying q{font:400 clamp(22px,5.8vw,28px)/1.3 Marcellus,Georgia,serif;quotes:none}
+.saying span{font-size:14px;color:#47695f}
+</style>
+<section>
+  <h2>Maula Ali (AS) ki baatein</h2>
+  <p>Aaj ke liye ek baat chun lein. Ya saari, koi limit nahi.</p>
+  <div class="saying" aria-live="polite"><q id="q"></q><span id="src"></span></div>
+  <button class="go" id="more" style="align-self:flex-start">Ek aur</button>
+</section>
+
+<style>
+.sweets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sweet{background:var(--panel);border-radius:18px;padding:12px 6px;font-size:15px;border:3px solid transparent}
+.sweet svg{display:block;width:100%;height:84px;margin-bottom:6px}
+.sweet.up{border-color:var(--gold)}
+.note{background:var(--cream);border-radius:18px;padding:16px 20px;min-height:86px;color:#123b34;display:grid;align-items:center}
+</style>
+<section>
+  <h2>Eid hai, to muh meetha</h2>
+  <p>Niaz Kaam Choor ki taraf se. Aap bas choose karein.</p>
+  <div class="sweets" id="sweets"></div>
+  <div class="note" id="note" aria-live="polite">Teeno mein se ek. Soch samajh kar, order pakka hai.</div>
+</section>
+
+<style>
+.letter{background:var(--cream);border-radius:22px;padding:24px 22px;color:#123b34}
+.letter p{color:inherit;margin-bottom:12px}
+.letter .sig{font:400 24px Marcellus,Georgia,serif;margin:0;color:#a2334c}
+</style>
+<section>
+  <h2>Aap ke liye chand lafz</h2>
+  <div class="letter">
+    <p>Hijab,</p>
+    <p>13 Rajab aap ko aur aap ke ghar walon ko bohat bohat mubarak ho.</p>
+    <p>Mujhe pata hai yeh din aap ke dil ke kitna qareeb hai. Isi liye main chahta tha ke aaj aap ki khushi mein main bhi shamil hoon. Jo din aap ke liye Eid hai, woh mere liye bhi khushi ka din hai, kyun ke aap khush hoti hain to mera din khud hi ban jata hai.</p>
+    <p>Allah Pak Maula Ali (AS) ke sadqe aap ki har jaiz dua qabool kare, aap ke ghar mein barkat rakhe, aur aap ko hamesha yun hi muskurata rakhe.</p>
+    <p>Aaj duaon mein mujhe bhi yaad rakhiye ga. SEO wali dua alag se.</p>
+    <p class="sig">Aap ka Kaam Choor</p>
+  </div>
+</section>
+
+<section class="open">
+  <div class="moon"></div>
+  <div class="ur" lang="ur" dir="rtl">۱۳ رجب مبارک</div>
+  <h1>Eid Mubarak, Hijab Fatima</h1>
+  <p>Raat roshan, chiragh roshan, aur sab se roshan aap ki muskurahat.</p>
+  <button class="go" id="boom">Aur aatishbazi</button>
+</section>
+</main>
+<nav><button id="prev" aria-label="Peeche">←</button><div id="say" role="status"></div><button id="next" aria-label="Aage">→</button></nav>
+</div>
+
+<script>
+{
+const $=i=>document.getElementById(i),S=[...document.querySelectorAll('section')],END=S.length-1;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let cur=0,lit=0,show,sayT;const done=new Set([3,5]),read=new Set();
+const block={0:'Pehle Bismillah to karein',1:'Abhi kuch chiragh baqi hain',2:'Saare cards khol lein, mehnat lagi hai',4:'Meetha chune baghair Eid nahi hoti'};
+const say=t=>{$('say').textContent=t;clearTimeout(sayT);sayT=setTimeout(()=>$('say').textContent='',3200)};
+const mark=()=>{$('prev').disabled=!cur;$('next').disabled=cur===END;$('next').classList.toggle('ready',done.has(cur))};
+const pass=(n,t)=>{done.add(n);say(t);mark()};
+function go(n){
+  cur=n;S.forEach((s,i)=>s.classList.toggle('on',i===n));S[n].scrollTop=0;
+  document.body.classList.toggle('dim',n>0&&n<END);$('say').textContent='';mark();
+  clearInterval(show);if(n===END){rocket();if(!calm)show=setInterval(rocket,1100)}
+}
+$('prev').onclick=()=>cur&&go(cur-1);
+$('next').onclick=()=>done.has(cur)?go(cur+1):say(block[cur]);
+$('start').onclick=()=>{done.add(0);go(1)};
+$('boom').onclick=()=>{for(let i=0;i<4;i++)setTimeout(rocket,i*200)};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&cur<END)$('next').click();if(e.key==='ArrowLeft')$('prev').click()});
+
+$('lamps').innerHTML=Array.from({length:13},(_,i)=>`<button class="lamp" aria-label="Chiragh ${i+1}" aria-pressed="false"><svg viewBox="0 0 62 88"><circle class="h" cx="31" cy="50" r="34" fill="#f3cd74"/><path d="M31 0V16" stroke="#f3cd74" stroke-width="2"/><path d="M31 12Q46 18 47 28H15Q16 18 31 12z" fill="#dcae52"/><path class="g" d="M16 28H46L51 50 44 70H18L11 50z"/><path d="M16 28L11 50 18 70M46 28L51 50 44 70M31 28V70" fill="none" stroke="#dcae52" stroke-width="2.5"/><path class="f" d="M31 38Q40 50 31 62Q22 50 31 38z" fill="#ff8f3c"/><path d="M17 70H45L40 78H22z" fill="#dcae52"/></svg></button>`).join('');
+$('lamps').onclick=e=>{const b=e.target.closest('.lamp');if(!b||b.classList.contains('lit'))return;
+  b.classList.add('lit');b.setAttribute('aria-pressed','true');lit++;$('glow').style.opacity=lit/13*.8;$('count').textContent=lit+' / 13 roshan';
+  try{navigator.vibrate&&navigator.vibrate(20)}catch(_){}
+  if(lit===13){$('count').textContent='13 / 13. Ab lag rahi hai jashan ki raat.';pass(1,'Aage chalein');rocket();setTimeout(rocket,300)}};
+
+const F=[['Kaaba mein wiladat','Riwayat hai ke Hazrat Ali (AS) ki wiladat Khana Kaaba ke andar hui. Isi liye Maulood-e-Kaaba.'],
+['Aap ke naam ka rishta','Un ki walida ka naam Fatima bint Asad tha, aur zauja Bibi Fatima (SA). Hijab Fatima, naam bhi kya khoob mila hai.'],
+['Ilm ka darwaza','Mashhoor hadees mein Nabi Kareem (SAW) ilm ka shehr hain aur Ali (AS) us ka darwaza.'],
+['Abu Turab','Yani mitti wale. Yeh laqab khud Nabi Kareem (SAW) ne pyar se diya tha.']];
+$('facts').innerHTML=F.map((f,i)=>`<button class="fact" data-i="${i}"><span><b>${f[0]}</b><small>tap karein</small></span></button>`).join('');
+$('facts').onclick=e=>{const b=e.target.closest('.fact');if(!b)return;const f=F[b.dataset.i],u=b.classList.toggle('up');
+  b.innerHTML=u?`<span>${f[1]}</span>`:`<span><b>${f[0]}</b><small>tap karein</small></span>`;read.add(b.dataset.i);
+  if(read.size===4&&!done.has(2))pass(2,'Sab parh liya, shabash')};
+
+const Q=[['Har insaan ki qeemat us hunar se hai jo us mein hai.','Nahjul Balagha, Hikmat 81. Aap ka SEO wala hunar bhi isi mein aata hai.'],
+['Qanaat aisi daulat hai jo kabhi khatam nahi hoti.','Nahjul Balagha, Hikmat 57'],
+['Dushman par qaboo pa lo, to us qaboo ke shukrane mein usay maaf kar do.','Nahjul Balagha, Hikmat 11. Kaam Choor ki ghaltiyon par bhi laagu karein.']];
+let q=0;const drawQ=()=>{$('q').textContent=Q[q][0];$('src').textContent=Q[q][1]};drawQ();
+$('more').onclick=()=>{q=(q+1)%Q.length;drawQ()};
+
+const W=[['Gulab jamun','<ellipse cx="50" cy="66" rx="42" ry="12" fill="#fdf4dd"/><circle cx="33" cy="50" r="16" fill="#8a3b1c"/><circle cx="66" cy="50" r="16" fill="#8a3b1c"/><circle cx="50" cy="34" r="16" fill="#a54b24"/><path d="M42 28q6-6 13-3" stroke="#f0a878" stroke-width="3" fill="none" stroke-linecap="round"/>','Gulab jamun, garam garam. Ginti nahi hogi, Eid hai.'],
+['Kheer','<path d="M10 40H90Q86 74 50 74T10 40z" fill="#ff8fa3"/><ellipse cx="50" cy="40" rx="40" ry="11" fill="#fff8e6"/><path d="M34 38l8 3M52 35l8 4M62 42l7-3M46 44l7 1" stroke="#6aa84f" stroke-width="4" stroke-linecap="round"/>','Thandi kheer, pista ziada. Behtareen intikhab.'],
+['Coffee','<path d="M22 32H70L65 74H27z" fill="#fdf4dd"/><path d="M70 40h8a9 9 0 0 1 0 20h-10" fill="none" stroke="#fdf4dd" stroke-width="6"/><ellipse cx="46" cy="32" rx="24" ry="6" fill="#6b3d20"/><path d="M38 22q-6-8 0-16M52 22q-6-8 0-16" stroke="#c6ddd2" stroke-width="3" fill="none" stroke-linecap="round"/>','Coffee meetha nahi hoti, lekin aap se behas kaun kare. Mithai saath mein ayegi.']];
+$('sweets').innerHTML=W.map((w,i)=>`<button class="sweet" data-i="${i}"><svg viewBox="0 0 100 80" aria-hidden="true">${w[1]}</svg>${w[0]}</button>`).join('');
+$('sweets').onclick=e=>{const b=e.target.closest('.sweet');if(!b)return;document.querySelectorAll('.sweet').forEach(x=>x.classList.toggle('up',x===b));
+  $('note').textContent=W[b.dataset.i][2];if(!done.has(4))pass(4,'Order likh liya')};
+
+const sky=$('sky'),fx=$('fx'),a=sky.getContext('2d'),c=fx.getContext('2d');let P=[],run=false;
+function size(){const d=devicePixelRatio||1;for(const[k,x]of[[sky,a],[fx,c]]){k.width=innerWidth*d;k.height=innerHeight*d;x.setTransform(d,0,0,d,0,0)}
+  a.fillStyle='#fdf4dd';for(let i=0;i<120;i++){a.globalAlpha=.2+Math.random()*.7;a.beginPath();a.arc(Math.random()*innerWidth,Math.random()*innerHeight*.65,Math.random()*1.4+.3,0,7);a.fill()}}
+size();addEventListener('resize',size);
+function rocket(){if(calm)return;const x=innerWidth*(.12+Math.random()*.76),y=innerHeight*(.08+Math.random()*.35),k=['#f3cd74','#ff8fa3','#7fe0c0','#fdf4dd'][Math.random()*4|0];
+  for(let i=0;i<64;i++){const t=i/64*6.283,v=1.5+Math.random()*3.5;P.push({x,y,u:Math.cos(t)*v,v:Math.sin(t)*v,k,n:0,m:60+Math.random()*35})}
+  if(!run){run=true;requestAnimationFrame(tick)}}
+function tick(){c.clearRect(0,0,innerWidth,innerHeight);P=P.filter(p=>p.n<p.m);
+  for(const p of P){p.u*=.97;p.v=p.v*.97+.045;p.x+=p.u;p.y+=p.v;p.n++;c.globalAlpha=1-p.n/p.m;c.fillStyle=p.k;c.beginPath();c.arc(p.x,p.y,2.2,0,7);c.fill()}
+  if(P.length)requestAnimationFrame(tick);else run=false}
+go(0);
+}
+</script>
+</body>
+</html>
