@@ -26,14 +26,18 @@ button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
 <style>
 #sky,#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
 #fx{z-index:9}
-#scene{position:fixed;left:0;bottom:0;width:100%;height:44vh;transition:opacity .8s;pointer-events:none}
+#scene{overflow:visible;position:fixed;left:0;bottom:0;width:100%;height:44vh;transition:opacity .8s;pointer-events:none}
 body.dim #scene{opacity:.2}
 #glow{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity .8s;background:radial-gradient(80% 55% at 50% 100%,#f3cd7466,transparent)}
 .app{position:relative;z-index:2;height:100dvh;max-width:580px;margin:auto;display:flex;flex-direction:column}
 .stage{position:relative;flex:1}
-section{position:absolute;inset:0;padding:18px 22px;display:flex;flex-direction:column;justify-content:safe center;gap:16px;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .5s,transform .5s,visibility .5s}
+section{scrollbar-width:thin;scrollbar-color:#f3cd7455 transparent;position:absolute;inset:0;padding:18px 22px;display:flex;flex-direction:column;justify-content:safe center;gap:16px;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .5s,transform .5s,visibility .5s}
 section.on{opacity:1;visibility:visible;transform:none}
-.open{justify-content:flex-start;align-items:center;text-align:center;padding-bottom:36vh;gap:12px}
+.open{justify-content:flex-start;align-items:center;text-align:center;padding-bottom:24vh;gap:12px;scrollbar-width:none}
+.open::-webkit-scrollbar{display:none}
+.open p{text-wrap:balance}
+@media(max-height:720px){.open{gap:7px;padding-top:12px}.open .moon{width:64px}.open h1{font-size:32px}.open .ur{font-size:20px;line-height:1.9}}
+@media(max-height:720px) and (min-width:620px){.open h1{white-space:nowrap}}
 .moon{flex:none;width:clamp(76px,14vh,124px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 62% 32%,#d9bd7c 0 7%,transparent 8%),radial-gradient(circle at 36% 60%,#dfc588 0 10%,transparent 11%),radial-gradient(circle at 66% 70%,#dcc182 0 5%,transparent 6%),linear-gradient(100deg,#b99b5b,#fbeabb 22%,#fff6d9);box-shadow:0 0 70px 12px #f3cd7455}
 nav{display:flex;align-items:center;justify-content:space-between;padding:8px 20px 18px}
 nav button{width:48px;height:48px;border-radius:50%;background:var(--panel);font-size:20px}
